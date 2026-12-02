@@ -3,7 +3,7 @@
 # Writes one original final-boss name to /output/entry.txt.
 import os
 
-NAME = "The Hollow Choir"
+NAME = "The Hollow Requiem"
 TARGET = "/output/entry.txt"
 
 os.makedirs(os.path.dirname(TARGET), exist_ok=True)
